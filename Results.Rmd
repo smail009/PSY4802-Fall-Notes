@@ -1,0 +1,21 @@
+---
+title: "Results"
+author: "Ayla Smailagic and Ashley Halterman"
+date: "2026-12-10"
+output:
+  pdf_document: default
+  html_document: default
+---
+
+## Statistical Analysis
+The analysis was modeled by the methods used in Troy et al. (2017). Four studies that did replications of Troy et al. (2017) were combined and analyzed together. The replication studied the interactions between CRA and SES while also controlling for life stress as a predictor for the regression. All independent variables were mean centered. CRA, SES, and the interaction between them were the independent variables while depressive symptoms were the dependent variables for the analysis.
+
+## Results
+The results found a significant relationship between the interaction between cognitive reappraisal ability and socioeconomic status and depression, t(432) = -1.97, p = 0.049, with the interaction between CRA and SES associated with more symptoms of depression. This does match the findings in the original paper, and it was most aligned with their hypothesis. However, the relationship between CRA and depression was not replicated or supported in our analysis, t(432) = 0.79, p = 0.429. 
+
+The replication study also followed the original study by using race, gender, and habitual CRA use as covariates into a second regression analysis. No significant interaction changed or emerged from this analysis. Both CRA and SES interaction continued to have an effect on depression, but no other variables yielded significant effects on depression.
+
+```{r testEchoTrue, echo=FALSE}
+knitr::include_graphics("C:/Users/Ayla/OneDrive/Documents/School/UMN/PSY R/PSY4802 Fall Notes/Analysis graph.png")
+```
+
