@@ -196,7 +196,6 @@ The results found a significant relationship between the interaction between cog
 The replication study also followed the original study by using race, gender, and habitual CRA use as covariates into a second regression analysis. No significant interaction changed or emerged from this analysis. Both CRA and SES interaction continued to have an effect on depression, but no other variables yielded significant effects on depression.
 
 ```{r}
-#SES is entered as a moderator of the relationship between CRA and CES-D.
 interaction_plot <- interactions::interact_plot(model = fit, 
                                                 pred = centerCRA, 
                                                 modx = centerSES, 
